@@ -13,25 +13,22 @@ To run as administrator, from Ctrl + R, type `powershell`, then press Ctrl + Shi
 
 ## Common Commands
 
-## Navigation 
-### ls - List directory contents
-This command lists the contents of a directory, including files and subdirectories. You can specify a path or directory name to list its contents.
-``` powershell
-ls <directory_path>
-
-$ Or
-
-ls <directory_name>
+## Miscellaneous
+### Clear - Clears the window content
+This command clears all history for the interactive window.
+```powershell
+clear
 ```
 
-### dir - List directory contents (alias for ls)
-This command is an alias for the `ls` command and can be used to list the contents of a directory.
-``` powershell
-dir <directory_path>
-
-$ Or
-
-dir <directory_name>
+## Navigation 
+### pwd - Print working directory path
+This command displays the current working directory path.
+```powershell
+pwd 
+```
+Output:
+```
+C:\Users\<username>\...
 ```
 
 ### cd - Change directory
@@ -58,15 +55,24 @@ Return to the previous directory
 cd ..
 ```
 
+### ls - List directory contents
+This command lists the contents of a directory, including files and subdirectories. You can specify a path or directory name to list its contents.
+``` powershell
+ls <directory_path>
 
-### pwd - Print working directory path
-This command displays the current working directory path.
-```powershell
-pwd 
+$ Or
+
+ls <directory_name>
 ```
-Output:
-```
-C:\Users\<username>\...
+
+### dir - List directory contents (alias for ls)
+This command is an alias for the `ls` command and can be used to list the contents of a directory.
+``` powershell
+dir <directory_path>
+
+$ Or
+
+dir <directory_name>
 ```
 
 ### tree - Display directory structure
@@ -111,7 +117,7 @@ This command removes the specified files or directories.
 rm <file_or_directory_name>
 ```
 
-### Get-Content - Display file content
+### Get-Content - Display file content (alias gc)
 This command displays the content of a specified file, allowing you to view its contents in the console.
 ```powershell
 Get-Content -Path <file_path>
@@ -136,7 +142,7 @@ Or:
 gc -Path "example.txt" -Head 10
 ```
 
-### New-Item - Create a new file or directory
+### New-Item - Create a new file or directory (alias ni)
 This command creates a new file or directory with the specified name and type.
 ```powershell
 New-Item -Path <path> -Name <name> -ItemType <type>
@@ -194,24 +200,6 @@ Example, this command writes the output of the `Get-Process` cmdlet to a file na
 Get-Process | Out-File -FilePath "processes.txt"
 ```
 
-## Networking
-### Test-Connection - Test network connectivity
-This command tests network connectivity to a specified host or IP address, similar to the ping command.
-```powershell
-Test-Connection -ComputerName <host_or_ip_address>
-```
-
-Example, this command tests network connectivity to www.google.com:
-```powershell
-Test-Connection  www.google.com
-```
-
-### Get-NetIPAddress - Display network configuration
-This command displays the network configuration of the system, including IP addresses, subnet masks, and default gateways.
-```powershell
-Get-NetIPAddress
-```
-
 ## System Administration and Processes
 ### hostname - Display the system hostname
 This command displays the hostname of the system, which is the unique name assigned to the computer on a network.
@@ -262,6 +250,24 @@ Get-Service -Name <service_name>
 This command restarts a specified service, allowing you to stop and start it again.
 ```powershell
 Restart-Service -Name <service_name>
+```
+
+## Networking
+### Test-Connection - Test network connectivity
+This command tests network connectivity to a specified host or IP address, similar to the ping command.
+```powershell
+Test-Connection -ComputerName <host_or_ip_address>
+```
+
+Example, this command tests network connectivity to www.google.com:
+```powershell
+Test-Connection  www.google.com
+```
+
+### Get-NetIPAddress - Display network configuration
+This command displays the network configuration of the system, including IP addresses, subnet masks, and default gateways.
+```powershell
+Get-NetIPAddress
 ```
 
 ## Help and Documentation
