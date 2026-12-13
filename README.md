@@ -11,7 +11,7 @@ Ctrl + R, then type `powershell` and hit enter.
 
 To run as administrator, from Ctrl + R, type `powershell`, then press Ctrl + Shift + Enter.
 
-## Common Commands
+# Common Commands
 
 ## Miscellaneous
 
@@ -27,6 +27,40 @@ This command clears all history for the interactive window.
 clear
 ```
 
+### Get-Date - Display the current date and time
+This command displays the current date and time in the console.
+```powershell
+Get-Date
+```
+
+### App Version - Display the version of PowerShell
+This command displays the version of PowerShell that is currently running.
+```powershell
+$PSVersionTable.PSVersion
+```
+
+### Version of Application - Display the version of a specific application
+This command displays the version of a specific application:
+```powershell
+ApplicationName --version
+```
+
+Or
+```powershell
+ApplicationName -v
+```
+
+Or
+```powershell
+ApplicationName.exe -version
+```
+
+### Where.exe - Display the path of an executable
+This command displays the path of an executable file, allowing you to locate the file on the system.
+```powershell
+where.exe <executable_name>
+```
+
 ### Comments
 This command is used to add comments in the script. Comments are ignored by the interpreter and are used to provide explanations or notes for the code.
 ``` powershell
@@ -40,6 +74,14 @@ Multi-line comments can be created using the `<#` and `#>` syntax:
  that can span multiple lines
 #>
 ```
+
+#### git diff - Compare files or directories
+Note: This command is not a native PowerShell command, but it can be used in PowerShell if Git is installed and available in the system's PATH.
+```powershell
+git diff --no-index file1.txt file2.txt
+```
+
+This command compares the contents of two files or directories and displays the differences between them. The `--no-index` option allows you to compare files that are not part of a Git repository.
 
 ## Navigation 
 ### pwd - Print working directory path
