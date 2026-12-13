@@ -14,6 +14,13 @@ To run as administrator, from Ctrl + R, type `powershell`, then press Ctrl + Shi
 ## Common Commands
 
 ## Miscellaneous
+
+### echo - Display a message or output text
+This command displays a message or outputs text to the console.
+```powershell
+echo "Hello, World!"
+```
+
 ### Clear - Clears the window content
 This command clears all history for the interactive window.
 ```powershell
