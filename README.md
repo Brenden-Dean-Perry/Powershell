@@ -20,6 +20,20 @@ This command clears all history for the interactive window.
 clear
 ```
 
+### Comments
+This command is used to add comments in the script. Comments are ignored by the interpreter and are used to provide explanations or notes for the code.
+``` powershell
+# This is a comment
+```
+
+Multi-line comments can be created using the `<#` and `#>` syntax:
+``` powershell
+<#
+ This is a multi-line comment
+ that can span multiple lines
+#>
+```
+
 ## Navigation 
 ### pwd - Print working directory path
 This command displays the current working directory path.
