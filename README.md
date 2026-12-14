@@ -77,6 +77,29 @@ git diff --no-index file1.txt file2.txt
 
 This command compares the contents of two files or directories and displays the differences between them. The `--no-index` option allows you to compare files that are not part of a Git repository.
 
+## Environment
+
+### Set Environment Variable - Set an environment variable
+This command sets an environment variable with a specified name and value, allowing you to store configuration settings or other information for use by applications and scripts.
+
+Set temporary environment variable (only for the current session):
+```powershell
+$env:<variable_name> = "<value>"
+```
+
+Set persistent environment variable (available in all future sessions):
+
+Warning: Do not store sensitive information in environment variables, as they can be accessed by other users or processes on the system.
+Should be used only when necessary and with caution.
+```powershell
+setx <variable_name> <value>
+```
+
+For example, this command sets an environment variable named "MY_VARIABLE" with the value "Hello, World!":
+```powershell
+setx MY_VARIABLE "Hello, World!"
+```
+
 ## Navigation 
 ### pwd - Print working directory path
 This command displays the current working directory path.
@@ -314,29 +337,6 @@ Get-Service -Name <service_name>
 This command restarts a specified service, allowing you to stop and start it again.
 ```powershell
 Restart-Service -Name <service_name>
-```
-
-## Environment
-
-### Set Environment Variable - Set an environment variable
-This command sets an environment variable with a specified name and value, allowing you to store configuration settings or other information for use by applications and scripts.
-
-Set temporary environment variable (only for the current session):
-```powershell
-$env:<variable_name> = "<value>"
-```
-
-Set persistent environment variable (available in all future sessions):
-
-Warning: Do not store sensitive information in environment variables, as they can be accessed by other users or processes on the system.
-Should be used only when necessary and with caution.
-```powershell
-setx <variable_name> <value>
-```
-
-For example, this command sets an environment variable named "MY_VARIABLE" with the value "Hello, World!":
-```powershell
-setx MY_VARIABLE "Hello, World!"
 ```
 
 ## Networking
