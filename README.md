@@ -55,12 +55,6 @@ Or
 ApplicationName.exe -version
 ```
 
-### Where.exe - Display the path of an executable
-This command displays the path of an executable file, allowing you to locate the file on the system.
-```powershell
-where.exe <executable_name>
-```
-
 ### Comments
 This command is used to add comments in the script. Comments are ignored by the interpreter and are used to provide explanations or notes for the code.
 ``` powershell
@@ -137,6 +131,13 @@ $ Or
 
 dir <directory_name>
 ```
+
+### Where.exe - Display the path of an executable
+This command displays the path of an executable file, allowing you to locate the file on the system.
+```powershell
+where.exe <executable_name>
+```
+
 
 ### tree - Display directory structure
 This command displays the directory structure in a tree-like format, showing the hierarchy of files and directories.
@@ -313,6 +314,29 @@ Get-Service -Name <service_name>
 This command restarts a specified service, allowing you to stop and start it again.
 ```powershell
 Restart-Service -Name <service_name>
+```
+
+## Environment
+
+### Set Environment Variable - Set an environment variable
+This command sets an environment variable with a specified name and value, allowing you to store configuration settings or other information for use by applications and scripts.
+
+Set temporary environment variable (only for the current session):
+```powershell
+$env:<variable_name> = "<value>"
+```
+
+Set persistent environment variable (available in all future sessions):
+
+Warning: Do not store sensitive information in environment variables, as they can be accessed by other users or processes on the system.
+Should be used only when necessary and with caution.
+```powershell
+setx <variable_name> <value>
+```
+
+For example, this command sets an environment variable named "MY_VARIABLE" with the value "Hello, World!":
+```powershell
+setx MY_VARIABLE "Hello, World!"
 ```
 
 ## Networking
